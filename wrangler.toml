@@ -3,7 +3,7 @@
 # -> Connect to Git -> pick this repo, production branch "main", no build
 # command, output dir ".". That creates demoboss-site.pages.dev as an
 # ADDITIONAL home; it does not change the current live sites
-# (jaykk99.github.io/demoboss-site, demoboss.onrender.com).
+# (jaykk99.github.io/demoboss-site, demoboss-site.pages.dev).
 # Pure static: no database wiring.
 name = "demoboss-site"
 pages_build_output_dir = "."
